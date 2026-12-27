@@ -1,0 +1,61 @@
+{
+  "id": "voix",
+  "version": "f004159ab4",
+  "modele": "onnx-community/whisper-tiny.en@794207f",
+  "transformers": "4.3.2",
+  "onnxruntime": "1.31.0-dev.20260914-8d85527a0",
+  "fichiers": [
+    {
+      "chemin": "modeles/whisper-tiny.en/added_tokens.json",
+      "taille": 34604
+    },
+    {
+      "chemin": "modeles/whisper-tiny.en/config.json",
+      "taille": 2197
+    },
+    {
+      "chemin": "modeles/whisper-tiny.en/generation_config.json",
+      "taille": 1646
+    },
+    {
+      "chemin": "modeles/whisper-tiny.en/normalizer.json",
+      "taille": 52666
+    },
+    {
+      "chemin": "modeles/whisper-tiny.en/onnx/decoder_model_merged_quantized.onnx",
+      "taille": 30718858
+    },
+    {
+      "chemin": "modeles/whisper-tiny.en/onnx/encoder_model_quantized.onnx",
+      "taille": 10124993
+    },
+    {
+      "chemin": "modeles/whisper-tiny.en/preprocessor_config.json",
+      "taille": 339
+    },
+    {
+      "chemin": "modeles/whisper-tiny.en/special_tokens_map.json",
+      "taille": 2173
+    },
+    {
+      "chemin": "modeles/whisper-tiny.en/tokenizer.json",
+      "taille": 2405679
+    },
+    {
+      "chemin": "modeles/whisper-tiny.en/tokenizer_config.json",
+      "taille": 282662
+    },
+    {
+      "chemin": "ort/ort-wasm-simd-threaded.asyncify.mjs",
+      "taille": 53057
+    },
+    {
+      "chemin": "ort/ort-wasm-simd-threaded.asyncify.wasm",
+      "taille": 26861777
+    },
+    {
+      "chemin": "transformers.min.js",
+      "taille": 587917
+    }
+  ]
+}
